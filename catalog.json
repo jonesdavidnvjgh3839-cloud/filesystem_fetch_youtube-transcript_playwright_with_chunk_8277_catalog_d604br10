@@ -5,25 +5,54 @@
       "course_id": "SCM-101",
       "title": "Professional Scrum Foundations",
       "expected_module_count": 5,
-      "status": "pending_review",
+      "status": "verified",
       "landing_page_url": "https://jonesdavidnvjgh3839-cloud.github.io/filesystem_fetch_youtube-transcript_playwright_with_chunk_8277_catalog_d604br10/pages/scm-101.html",
-      "youtube_url": "https://www.youtube.com/watch?v=Q5k7a9YEoUI"
+      "youtube_url": "https://www.youtube.com/watch?v=Q5k7a9YEoUI",
+      "actual_module_count": 5,
+      "actual_modules": [
+        "Scrum Theory & Empiricism",
+        "Scrum Roles: Product Owner, Scrum Master, Developers",
+        "Scrum Artifacts: Product Backlog, Sprint Backlog, Increment",
+        "Scrum Events: Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective",
+        "Definition of Done"
+      ],
+      "reconciled_at": "2026-08-21 13:12:43"
     },
     {
       "course_id": "PYD-202",
       "title": "Python for Data Analysis",
       "expected_module_count": 5,
-      "status": "pending_review",
+      "status": "extra_modules",
       "landing_page_url": "https://jonesdavidnvjgh3839-cloud.github.io/filesystem_fetch_youtube-transcript_playwright_with_chunk_8277_catalog_d604br10/pages/pyd-202.html",
-      "youtube_url": "https://www.youtube.com/watch?v=kqtD5dpn9C8"
+      "youtube_url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+      "actual_module_count": 7,
+      "actual_modules": [
+        "Python Fundamentals",
+        "NumPy Essentials",
+        "Pandas DataFrames",
+        "Data Visualization with Matplotlib",
+        "Data Cleaning Techniques",
+        "Exploratory Statistics",
+        "Project: End-to-End Analysis"
+      ],
+      "reconciled_at": "2026-08-21 13:12:43"
     },
     {
       "course_id": "MKT-303",
       "title": "Digital Marketing Essentials",
       "expected_module_count": 7,
-      "status": "pending_review",
+      "status": "missing_modules",
       "landing_page_url": "https://jonesdavidnvjgh3839-cloud.github.io/filesystem_fetch_youtube-transcript_playwright_with_chunk_8277_catalog_d604br10/pages/mkt-303.html",
-      "youtube_url": "https://www.youtube.com/watch?v=bixR-KIJKYM"
+      "youtube_url": "https://www.youtube.com/watch?v=bixR-KIJKYM",
+      "actual_module_count": 5,
+      "actual_modules": [
+        "Market Research & Personas",
+        "SEO Fundamentals",
+        "Content Marketing",
+        "Social Media Strategy",
+        "Email Marketing"
+      ],
+      "reconciled_at": "2026-08-21 13:12:43"
     }
   ]
 }
