@@ -1,0 +1,29 @@
+{
+  "catalog_owner": "Training Dept",
+  "courses": [
+    {
+      "course_id": "SCM-101",
+      "title": "Professional Scrum Foundations",
+      "expected_module_count": 5,
+      "status": "pending_review",
+      "landing_page_url": "https://jonesdavidnvjgh3839-cloud.github.io/filesystem_fetch_youtube-transcript_playwright_with_chunk_8277_catalog_d604br10/pages/scm-101.html",
+      "youtube_url": "https://www.youtube.com/watch?v=Q5k7a9YEoUI"
+    },
+    {
+      "course_id": "PYD-202",
+      "title": "Python for Data Analysis",
+      "expected_module_count": 5,
+      "status": "pending_review",
+      "landing_page_url": "https://jonesdavidnvjgh3839-cloud.github.io/filesystem_fetch_youtube-transcript_playwright_with_chunk_8277_catalog_d604br10/pages/pyd-202.html",
+      "youtube_url": "https://www.youtube.com/watch?v=kqtD5dpn9C8"
+    },
+    {
+      "course_id": "MKT-303",
+      "title": "Digital Marketing Essentials",
+      "expected_module_count": 7,
+      "status": "pending_review",
+      "landing_page_url": "https://jonesdavidnvjgh3839-cloud.github.io/filesystem_fetch_youtube-transcript_playwright_with_chunk_8277_catalog_d604br10/pages/mkt-303.html",
+      "youtube_url": "https://www.youtube.com/watch?v=bixR-KIJKYM"
+    }
+  ]
+}
